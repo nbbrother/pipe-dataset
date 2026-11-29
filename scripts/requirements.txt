@@ -1,0 +1,6 @@
+# Minimal requirements for scripts/load_example.py
+# Decoding the .bin point clouds only needs numpy.
+numpy>=1.22
+
+# Only needed for `python scripts/load_example.py --plot <i>`
+matplotlib>=3.5

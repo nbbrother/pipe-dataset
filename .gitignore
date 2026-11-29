@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Outputs from scripts/load_example.py --plot
+pipe_*.png
+
+# Never commit the full collection into this repository.
+# The 200-case sample under data/points_bin/ IS tracked, so make the intent explicit.
+data/full/
+*.zip
+
+# safety net: the sample point clouds must never be ignored
+!data/points_bin/*.bin
